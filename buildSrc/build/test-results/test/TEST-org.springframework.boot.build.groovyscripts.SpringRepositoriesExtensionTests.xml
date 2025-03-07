@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" tests="11" skipped="0" failures="0" errors="0" timestamp="2025-03-07T10:41:32.092Z" hostname="fv-az972-958" time="0.681">
+  <properties/>
+  <testcase name="mavenRepositoriesWhenNotCommercialRelease()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.34"/>
+  <testcase name="mavenRepositoriesWhenNotCommercialMilestone()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.174"/>
+  <testcase name="mavenRepositoriesWhenRepositoryEnvironmentVariables()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.061"/>
+  <testcase name="mavenRepositoriesWithRepositorySpecificEnvironmentVariables()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.009"/>
+  <testcase name="mavenRepositoriesWhenConditionDoesNotMatch()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.001"/>
+  <testcase name="mavenRepositoriesWhenCommercialRelease()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.004"/>
+  <testcase name="mavenRepositoriesWhenNotCommercialSnapshot()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.005"/>
+  <testcase name="mavenRepositoriesWhenConditionMatches()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.004"/>
+  <testcase name="mavenRepositoriesWhenCommercialSnapshot()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.027"/>
+  <testcase name="mavenRepositoriesWhenCommercialMilestone()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.012"/>
+  <testcase name="mavenRepositoriesExcludingBootGroup()" classname="org.springframework.boot.build.groovyscripts.SpringRepositoriesExtensionTests" time="0.039"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

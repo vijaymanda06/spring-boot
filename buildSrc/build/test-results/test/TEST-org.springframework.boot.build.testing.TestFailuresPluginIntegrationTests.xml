@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.springframework.boot.build.testing.TestFailuresPluginIntegrationTests" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-03-07T10:41:40.008Z" hostname="fv-az972-958" time="20.424">
+  <properties/>
+  <testcase name="multiProjectParallel()" classname="org.springframework.boot.build.testing.TestFailuresPluginIntegrationTests" time="13.094"/>
+  <testcase name="multiProjectContinue()" classname="org.springframework.boot.build.testing.TestFailuresPluginIntegrationTests" time="4.029"/>
+  <testcase name="singleProject()" classname="org.springframework.boot.build.testing.TestFailuresPluginIntegrationTests" time="1.621"/>
+  <testcase name="multiProject()" classname="org.springframework.boot.build.testing.TestFailuresPluginIntegrationTests" time="1.68"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

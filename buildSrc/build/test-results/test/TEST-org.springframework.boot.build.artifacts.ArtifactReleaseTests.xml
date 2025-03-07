@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.springframework.boot.build.artifacts.ArtifactReleaseTests" tests="8" skipped="0" failures="0" errors="0" timestamp="2025-03-07T10:41:06.632Z" hostname="fv-az972-958" time="0.071">
+  <properties/>
+  <testcase name="whenProjectVersionIsSnapshotThenTypeIsSnapshot()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.01"/>
+  <testcase name="whenProjectVersionIsMilestoneThenRepositoryIsArtifactoryMilestone()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.009"/>
+  <testcase name="whenProjectVersionIsSnapshotThenRepositoryIsArtifactorySnapshot()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.009"/>
+  <testcase name="whenProjectVersionIsReleaseCandidateThenTypeIsMilestone()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.009"/>
+  <testcase name="whenProjectVersionIsMilestoneThenTypeIsMilestone()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.008"/>
+  <testcase name="whenProjectVersionIsReleaseThenTypeIsRelease()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.008"/>
+  <testcase name="whenProjectVersionIsReleaseThenRepositoryIsMavenCentral()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.008"/>
+  <testcase name="whenProjectVersionIsReleaseCandidateThenRepositoryIsArtifactoryMilestone()" classname="org.springframework.boot.build.artifacts.ArtifactReleaseTests" time="0.009"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.springframework.boot.build.context.properties.CompoundRowTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-03-07T10:41:31.043Z" hostname="fv-az972-958" time="0.021">
+  <properties/>
+  <testcase name="simpleProperty()" classname="org.springframework.boot.build.context.properties.CompoundRowTests" time="0.021"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

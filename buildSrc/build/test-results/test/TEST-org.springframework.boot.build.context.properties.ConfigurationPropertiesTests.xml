@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="org.springframework.boot.build.context.properties.ConfigurationPropertiesTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-03-07T10:41:31.066Z" hostname="fv-az972-958" time="0.013">
+  <properties/>
+  <testcase name="whenJsonHasAnIntegerDefaultValueThenItRemainsAnIntegerWhenRead()" classname="org.springframework.boot.build.context.properties.ConfigurationPropertiesTests" time="0.013"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
